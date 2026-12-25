@@ -53,6 +53,8 @@ Sopra il messaggio trovi la barra degli **elementi**, con i nomi in italiano:
 - **Testo**, **Immagine**, **Pulsante**, **Linea**, **Spazio**;
 - **Sezione**, **2 colonne**, **3 colonne**, per organizzare il layout;
 - **Annulla** e **Ripeti**, per tornare indietro o rifare un passo.
+- **Schermo intero**, per lavorare sul messaggio usando tutta la finestra. Si
+  torna alla pagina con **Riduci** o con il tasto Esc.
 
 Per aggiungere un elemento puoi:
 
