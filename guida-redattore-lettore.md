@@ -47,33 +47,39 @@ iscritti* e *Segmenti*. In sintesi:
 
 ### Campagne
 
-Per creare una campagna vai in **Campagne → Nuova**.
+Il modo più semplice per scrivere una email è il pulsante **Scrivi una nuova email**
+nella **Panoramica**. Oppure vai in **Campagne → Nuova campagna**. La creazione è in
+tre passi:
 
-1. **Impostazioni.** Dai un nome, un oggetto e scegli il **mittente**.
-2. **Destinatari.** Nel campo **Destinatari** scrivi il nome di una lista o di un
-   segmento: compaiono i suggerimenti, ciascuno con il tipo (**Lista** o
-   **Segmento**). Puoi anche spuntarli nel pannello dei segmenti. Se ti serve un
-   segmento che non esiste, scegli **+ Crea segmento**. Un iscritto che rientra in
-   più destinatari riceve la campagna una sola volta.
-3. **Contenuto.** Usa l'editor visuale: trascini i blocchi nel messaggio. Se hai
-   già un template, puoi partire da quello con **Parti da un template**.
-4. **Immagini.** Usa **Galleria media** per scegliere un'immagine già caricata
-   nel namespace, o per caricarne una nuova. Per inserirla, seleziona prima un
-   elemento nel messaggio: l'immagine viene inserita subito dopo. Con un doppio
-   clic su un'immagine già presente, la galleria la sostituisce.
-5. **Pagina da un sito.** Il pannello di scraping ti permette di copiare il
-   contenuto di una pagina web, o gli ultimi articoli di un sito WordPress, e
-   trascinarlo nel messaggio. Le immagini scaricate finiscono nella galleria del
-   namespace e si riusano in altre campagne.
-6. **Prova.** Prima di inviare, manda una prova al tuo indirizzo. La prova è
-   consentita solo al tuo indirizzo.
-7. **Salva.** Il pulsante **Salva** conserva la campagna senza inviarla.
+1. **A chi e oggetto.** Nel campo **A chi la mandi?** scegli una o più liste o
+   segmenti: compaiono i suggerimenti, ciascuno con il tipo (**Lista** o
+   **Segmento**). Se ti serve un segmento che non esiste, crealo dal selettore con
+   **+ Crea segmento**. Scrivi l'oggetto. **Avanti** si attiva quando ci sono
+   entrambi. Un iscritto che rientra in più destinatari riceve la campagna una
+   sola volta.
+2. **Scrivi il messaggio.** Puoi partire da un template con **Parti da un
+   template…**. Il messaggio si compone trascinando o cliccando gli elementi
+   (**Testo**, **Immagine**, **Pulsante**, e così via) che trovi sopra il messaggio.
+   Doppio clic su un testo per scriverlo. Scrivi `[FIRST_NAME]` dove vuoi il nome
+   di chi riceve, e lascia in fondo il link di disiscrizione.
+3. **Controlla e salva.** Vedi a chi va, l'oggetto e da quale indirizzo parte.
+   Prima di inviare, manda una prova: il redattore può mandarla solo al proprio
+   indirizzo. Poi scegli **Salva e vai all'invio**: nella pagina della campagna
+   avvii o pianifichi l'invio. Salvando non parte nulla.
 
-Per avviare l'invio apri la campagna e usa il pulsante di avvio: parte subito,
-senza conferma, e la scheda si aggiorna da sola dopo pochi secondi. Durante l'invio
-puoi metterla in pausa, riprenderla o annullarla. Se un iscritto è in attesa di
-verifica email, la campagna lo segnala nel banner e non lo includerà finché
-l'esito non è disponibile.
+**Immagini.** Il pulsante **Immagine** inserisce un blocco e apre la **Galleria
+media**, dove scegli un'immagine già caricata nel namespace o ne carichi una nuova.
+Per sostituire un'immagine già nel messaggio fai doppio clic su di essa, oppure
+seleziona l'immagine e usa **Cambia immagine**.
+
+**Link.** Selezionando un pulsante, compare sopra il messaggio il campo **Link del
+pulsante**. Per un'immagine il campo è **Link (facoltativo)**.
+
+Per avviare l'invio apri la campagna e usa il pulsante di avvio. Postino chiede
+una conferma; poi parte, e la scheda si aggiorna da sola dopo pochi secondi.
+Durante l'invio puoi metterla in pausa, riprenderla o annullarla. Se un iscritto è
+in attesa di verifica email, la campagna lo segnala nel banner e non lo includerà
+finché l'esito non è disponibile.
 
 ### Galleria media e spazio
 

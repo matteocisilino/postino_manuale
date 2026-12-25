@@ -14,31 +14,37 @@ quella ricevuta. Il cambio ti porta di nuovo alla console.
 
 ## La barra laterale
 
-La barra laterale raggruppa le sezioni in quattro gruppi:
+La barra laterale mostra in vista il lavoro di tutti i giorni: **Panoramica**,
+**Campagne**, **Liste** e **Template**. Il resto sta sotto **Amministrazione**, un
+gruppo che si apre con un clic (si apre da solo quando sei dentro una sua pagina).
 
-- **Contenuti:** Liste, Campagne, Template.
-- **Consegna:** Domini di invio, Mittenti, Bounce e soppressioni.
-- **Accesso:** Namespace, Spazio media, Utenti e accessi, Chiavi API, Webhook.
-- **Sistema:** Registro attività, Cestino, Stato del sistema, Impostazioni.
+Nel gruppo **Amministrazione** ci sono: Domini di invio, Mittenti, Bounce e
+soppressioni, Namespace, Spazio media, Crediti, Utenti e accessi, Chiavi API,
+Webhook, Registro attività, Cestino, Listino, Stato del sistema, Impostazioni.
+Infrastruttura di invio compare solo al super admin.
 
-Alcune voci compaiono solo se hai il ruolo adatto. Domini di invio, Mittenti,
-Spazio media, Utenti e accessi, Chiavi API e Webhook si vedono solo se sei
-amministratore di almeno un namespace; lo stesso vale per Namespace, Crediti,
-Registro attività, Listino e Stato del sistema. Redattori e lettori non le
-trovano nel menu. Sotto il tuo nome vedi il livello: Utente o Amministratore.
+Non tutte le voci sono visibili a tutti. Redattori e lettori non vedono le voci
+amministrative (Domini di invio, Mittenti, Spazio media, Utenti e accessi, Chiavi
+API, Webhook, Namespace, Crediti, Registro attività, Listino, Stato del sistema):
+nel gruppo restano Bounce e soppressioni, Cestino e Impostazioni. Sotto il tuo nome
+vedi il livello: Utente o Amministratore.
 
 ## La panoramica
 
-La voce **Panoramica** apre la pagina iniziale. Mostra:
+La voce **Panoramica** apre la pagina iniziale. In alto c'è il pulsante **Scrivi una
+nuova email**, che apre la creazione di una campagna in tre passi (a chi e oggetto,
+scrivi il messaggio, controlla e invia). Se non sei super admin, a destra trovi
+**Richiedi assistenza**.
 
-- il riquadro **Spazio media**, con l'uso della galleria per ogni namespace in cui
-  hai un ruolo (per gli amministratori anche la ripartizione dello spazio ai figli);
-- il riquadro **Crediti recipientcheck**, se la verifica email è attiva per i tuoi
+Sotto, la pagina mostra:
+
+- per gli amministratori di namespace, il riquadro **Spazio media**, con l'uso della
+  galleria per ogni namespace in cui hai un ruolo (anche la ripartizione dello
+  spazio ai figli);
+- per gli amministratori di namespace, il riquadro **Crediti e movimenti** e il
+  riquadro **Crediti recipientcheck**, se la verifica email è attiva per i tuoi
   namespace: saldo e costo di una verifica;
 - le richieste di assistenza in attesa, se sei super admin.
-
-Se sei redattore o lettore, in alto trovi una guida in tre passi: scegli la
-lista, crea la campagna, invia o pianifica.
 
 ## Il namespace attivo
 

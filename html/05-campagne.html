@@ -36,70 +36,91 @@ blockquote { margin:14px 0; padding:8px 14px; border-left:4px solid var(--accent
 </style></head>
 <body><nav class="side"><h1>Manuale di Postino</h1><ol><li><a href="index.html">Indice generale</a></li><li><a href="01-accesso-e-navigazione.html">1. Primo accesso e navigazione</a></li><li><a href="02-namespace-ruoli-utenti.html">2. Namespace, ruoli e utenti</a></li><li><a href="03-liste-e-iscritti.html">3. Liste e iscritti</a></li><li><a href="04-segmenti.html">4. Segmenti</a></li><li><a href="05-campagne.html" class="current">5. Campagne</a></li><li><a href="06-galleria-e-spazio.html">6. Galleria media e spazio</a></li><li><a href="07-statistiche.html">7. Statistiche</a></li><li><a href="08-cestino.html">8. Cestino e ripristino</a></li><li><a href="09-api.html">9. API per sviluppatori</a></li><li><a href="10-crediti-invii.html">10. Crediti sugli invii</a></li><li><a href="11-mittenti-e-invio.html">11. Mittenti e invio</a></li><li><a href="12-domini-di-invio.html">12. Domini di invio</a></li></ol></nav><main><div class="toc"><strong>In questa pagina</strong><ol><li><a href="#creare-una-campagna">Creare una campagna</a></li><li><a href="#scrivere-il-contenuto">Scrivere il contenuto</a></li><li><a href="#invio">Invio</a></li><li><a href="#digest-rss">Digest RSS</a></li><li><a href="#triggered">Triggered</a></li></ol></div><h1 id="5-campagne">5. Campagne</h1>
 <h2 id="creare-una-campagna">Creare una campagna</h2>
-<p>Vai in <strong>Campagne → Nuova campagna</strong>. Scegli il <strong>namespace</strong> e il <strong>tipo di
-campagna</strong>: non si cambia più dopo la creazione.</p>
+<p>Il modo più semplice è il pulsante <strong>Scrivi una nuova email</strong> nella
+<strong>Panoramica</strong>. Lo stesso percorso si apre da <strong>Campagne → Nuova campagna</strong>.</p>
+<p>La creazione avviene in <strong>tre passi</strong>, visibili in cima alla pagina. Puoi
+tornare indietro cliccando il passo che ti serve.</p>
+<ol>
+<li><strong>A chi e oggetto.</strong> Scegli a chi mandarla (<strong>A chi la mandi?</strong>: una o più
+   liste, o segmenti) e scrivi l'<strong>oggetto</strong>. Il pulsante <strong>Avanti</strong> si attiva
+   quando ci sono entrambi; altrimenti la pagina ti dice cosa manca.</li>
+<li><strong>Scrivi il messaggio.</strong> Componi il contenuto (vedi la sezione sotto).</li>
+<li><strong>Controlla e salva.</strong> Vedi un riepilogo (a chi, oggetto, da quale indirizzo),
+   puoi mandare una prova e poi scegliere <strong>Salva e vai all'invio</strong>. Salvando non
+   parte nulla: la pagina successiva è quella dove avvii o pianifichi l'invio.</li>
+</ol>
+<p>Se il salvataggio trova un errore, Postino ti riporta al passo dove si trova.</p>
+<h3 id="opzioni-avanzate">Opzioni avanzate</h3>
+<p>Nel passo 1 le <strong>Opzioni avanzate</strong> sono chiuse. Di solito non servono; le trovi lì:</p>
 <ul>
-<li><strong>Normale (<code>regular</code>):</strong> una newsletter che invii tu, subito o pianificata.</li>
-<li><strong>Digest RSS:</strong> genera e invia automaticamente i nuovi articoli di un feed.</li>
-<li><strong>Triggered:</strong> innescata da un sistema esterno tramite API, non da qui.</li>
+<li><strong>Nome interno:</strong> il nome che vedi in elenco. Se lo lasci vuoto, è l'oggetto.</li>
+<li><strong>Mittente:</strong> visibile solo se il tuo namespace ha più configurazioni di invio.</li>
+<li><strong>Email mittente:</strong> l'indirizzo da cui parte la campagna e le prove. Per una
+  nuova campagna è precompilato con il tuo indirizzo. Svuotalo per usare
+  l'indirizzo del mittente scelto. Con l'invio gestito da Postino il dominio
+  deve essere un dominio di invio verificato, altrimenti la campagna non parte.
+  Con un relay SMTP, controlla che il tuo server di posta accetti quell'indirizzo.</li>
+<li><strong>Tipo di campagna:</strong> <strong>Normale</strong>, <strong>Digest RSS</strong> o <strong>Triggered</strong> (vedi sotto).
+  Si sceglie alla creazione e non si cambia più.</li>
+<li><strong>URL base delle immagini:</strong> vedi la sezione <em>Scrivere il contenuto</em>.</li>
 </ul>
-<p>Compila nome, oggetto email e scegli il <strong>mittente</strong> (una configurazione di
-invio già creata in Mittenti). In <strong>Destinatari</strong> scegli una o più liste e
-segmenti: un iscritto presente in più destinatari riceve la campagna <strong>una
-sola volta</strong>. Finché non scegli almeno un destinatario il pulsante per
-salvare resta disattivato, e sotto compare il link <strong>Vai ai destinatari</strong>.</p>
-<p><strong>Email mittente:</strong> per una nuova campagna è precompilata con l'indirizzo
-dell'utente che la crea, ed è l'indirizzo da cui partono la campagna e le prove. Svuotala
-per usare l'indirizzo del mittente scelto. Con l'invio gestito da Postino il
-dominio dell'indirizzo deve essere un dominio di invio verificato, altrimenti
-la campagna non parte. Con un relay SMTP, controlla che il tuo server di
-posta accetti quell'indirizzo come mittente.</p>
+<p>Il <strong>Nome interno</strong>, il <strong>Mittente</strong> e l'<strong>Email mittente</strong> restano modificabili
+anche dopo la creazione, finché la campagna non è in invio.</p>
+<p>Il <strong>Digest RSS</strong> mostra nel passo 1 il campo <strong>URL del feed RSS</strong>.</p>
 <h2 id="scrivere-il-contenuto">Scrivere il contenuto</h2>
-<p>Puoi partire da un <strong>template</strong> esistente (opzionale): se il template era
-stato creato con l'editor visuale lo ritrovi così com'era; se era in
-HTML/testo semplice, parti da quel testo.</p>
-<p>Il contenuto si scrive in due modi, intercambiabili con un clic:</p>
+<p>Il passo 2 è dedicato al messaggio.</p>
+<p><strong>Parti da un template</strong> (opzionale): il menu in alto carica un template esistente.
+Se il template era stato creato con l'editor visuale lo ritrovi così com'era; se
+era in HTML o testo semplice, parti da quel testo.</p>
+<h3 id="leditor-visuale">L'editor visuale</h3>
+<p>Sopra il messaggio trovi la barra degli <strong>elementi</strong>, con i nomi in italiano:</p>
 <ul>
-<li><strong>Editor visuale:</strong> componi il messaggio trascinando blocchi su un
-  canvas (lo stesso motore usato per i Template). Usa <strong>Galleria media</strong>
-  per inserire un'immagine già caricata o per caricarne una nuova: prima
-  seleziona un elemento del canvas, poi scegli l'immagine, che viene
-  inserita subito dopo l'elemento selezionato. Per <strong>sostituire</strong>
-  un'immagine fai doppio clic su di essa e scegline un'altra dalla galleria.</li>
-<li><strong>Modifica HTML:</strong> la casella di testo parte dall'HTML del messaggio che
-  stai componendo nell'editor visuale, così puoi ritoccarlo o copiarlo.</li>
+<li><strong>Testo</strong>, <strong>Immagine</strong>, <strong>Pulsante</strong>, <strong>Linea</strong>, <strong>Spazio</strong>;</li>
+<li><strong>Sezione</strong>, <strong>2 colonne</strong>, <strong>3 colonne</strong>, per organizzare il layout;</li>
+<li><strong>Annulla</strong> e <strong>Ripeti</strong>, per tornare indietro o rifare un passo.</li>
 </ul>
-<p>Il passaggio tra le due modalità funziona così:</p>
+<p>Per aggiungere un elemento puoi:</p>
 <ul>
-<li>Da <strong>visuale a HTML</strong> non perdi nulla: ritrovi esattamente il contenuto
-  del canvas, convertito in HTML.</li>
-<li>Da <strong>HTML a visuale</strong> l'editor visuale riprende il suo contenuto, ma non
-  può importare l'HTML scritto a mano. Se nel frattempo hai modificato
-  l'HTML, Postino ti chiede conferma prima di scartare quelle modifiche.</li>
-<li>Una campagna salvata in modalità HTML si riapre in HTML, e chi la apre
-  vede le modifiche fatte a mano. Passando all'editor visuale si riparte da
-  un modello nuovo, e anche qui viene chiesta conferma.</li>
+<li><strong>cliccarlo</strong>: viene inserito dopo l'elemento selezionato, oppure in fondo al
+  messaggio, sopra il piè di pagina con il link di disiscrizione;</li>
+<li><strong>trascinarlo</strong> nel messaggio, nel punto che ti serve. Mentre trascini, il
+  messaggio scorre se arrivi vicino al bordo.</li>
+</ul>
+<p>Altre azioni utili:</p>
+<ul>
+<li><strong>Scrivere un testo:</strong> doppio clic sul testo nel messaggio.</li>
+<li><strong>Immagine:</strong> cliccando <strong>Immagine</strong> (o trascinandola) il blocco viene inserito e
+  si apre la <strong>galleria media</strong>. Per sostituire un'immagine già presente fai doppio
+  clic su di essa, oppure seleziona l'immagine e usa <strong>Cambia immagine</strong>. Dettagli
+  nel capitolo <em>Galleria media e spazio</em>.</li>
+<li><strong>Link di un pulsante o di un'immagine:</strong> selezionando un pulsante o un'immagine
+  compare, sopra il messaggio, un riquadro con il campo <strong>Link del pulsante</strong> (o
+  <strong>Link (facoltativo)</strong> per l'immagine).</li>
+<li><strong>Bozza dall'AI:</strong> sotto l'editor c'è <strong>Fatti scrivere una bozza dall'AI</strong>, una
+  sezione chiusa da aprire se vuoi una prima versione del testo.</li>
 </ul>
 <p><strong>Tag di merge:</strong> scrivi <code>[FIRST_NAME]</code>, <code>[EMAIL]</code>, <code>[UNSUBSCRIBE_URL]</code> o la
 chiave di un campo personalizzato in maiuscolo (es. <code>[CITTA]</code>) per inserire
 i dati di ogni iscritto. Un tag che non corrisponde a nessun campo, o un
 campo vuoto, diventa testo vuoto. Il resto del messaggio, comprese altre
-parentesi quadre, resta com'è.</p>
-<p><strong>URL base delle immagini</strong> (opzionale): se nell'HTML usi percorsi relativi
-come <code>img/logo.png</code>, indica qui l'indirizzo da cui vanno recuperati (es.
-<code>https://tuosito.it/cartella/</code>).</p>
-<h3 id="libreria-di-scraping">Libreria di scraping</h3>
-<p>Nel pannello <strong>Libreria di scraping</strong>, a fianco dell'editor visuale, puoi
-incollare l'URL di una pagina web (tipicamente il tuo sito) e premere
-<strong>Scansiona</strong>: il sistema scarica testo e immagini della pagina, li ripulisce
-da stili e script e li mostra come blocchi da trascinare nel messaggio. Le
-pagine già scansionate restano come scorciatoie, anche se chiudi e riapri la
-campagna, per poterle riscansionare in futuro.</p>
-<p><strong>Attenzione</strong>, come ricorda l'avviso nel pannello: usa solo contenuti di cui
-hai i diritti (il tuo sito o materiale di tua proprietà) — la responsabilità
-dell'uso di contenuti di terzi è tua. Le immagini che trascini nel messaggio
-e poi salvi restano ospitate su Postino, non collegate al sito originale;
-quelle scaricate ma non usate vengono eliminate al salvataggio.</p>
+parentesi quadre, resta com'è. Lascia in fondo il link di disiscrizione.</p>
+<p><strong>URL base delle immagini</strong> (opzionale, nelle Opzioni avanzate): se nell'HTML usi
+percorsi relativi come <code>img/logo.png</code>, indica qui l'indirizzo da cui vanno
+recuperati (es. <code>https://tuosito.it/cartella/</code>).</p>
+<h3 id="modifica-html-esperti">Modifica HTML (esperti)</h3>
+<p>Il link <strong>Modifica HTML (esperti)</strong> passa alla casella di testo con l'HTML del
+messaggio. Il link <strong>Editor visuale</strong> torna all'editor.</p>
+<p>Il passaggio tra le due modalità funziona così:</p>
+<ul>
+<li>Da <strong>visuale a HTML</strong> non perdi nulla: ritrovi esattamente il contenuto
+  del canvas, convertito in HTML.</li>
+<li>Da <strong>HTML a visuale</strong> l'editor visuale non può importare l'HTML scritto a mano.
+  Se nel frattempo hai modificato l'HTML, Postino ti chiede conferma prima di
+  scartare quelle modifiche.</li>
+<li>Una campagna salvata in modalità HTML si riapre in HTML, e chi la apre vede le
+  modifiche fatte a mano. Passando all'editor visuale si riparte da un modello
+  nuovo, e anche qui viene chiesta conferma.</li>
+</ul>
 <h2 id="invio">Invio</h2>
 <p>Dalla scheda di una campagna in bozza:</p>
 <ul>
@@ -112,7 +133,8 @@ quelle scaricate ma non usate vengono eliminate al salvataggio.</p>
 <li><strong>Pianifica:</strong> scegli data e ora (nel tuo fuso orario) e conferma — un
   controllo automatico avvia la campagna quando arriva l'orario.</li>
 <li><strong>Invia prova:</strong> manda il messaggio a un indirizzo a tua scelta, per
-  controllare com'arriva prima dell'invio vero.</li>
+  controllare com'arriva prima dell'invio vero. Un redattore può mandare la prova
+  solo al proprio indirizzo.</li>
 </ul>
 <p>Durante l'invio puoi <strong>metterlo in pausa</strong> e <strong>riprenderlo</strong>. Per annullare
 una campagna pianificata, in pausa o in corso usa <strong>Annulla</strong>: una campagna
@@ -124,16 +146,16 @@ chi, nel frattempo, è diventato un destinatario valido e non l'ha ancora
 ricevuta (per esempio un indirizzo che era in attesa di verifica email).</p>
 <p><strong>Duplica</strong> crea una copia della campagna in bozza, con lo stesso contenuto e
 le stesse impostazioni, utile per rimandare un invio annullato o ripetere una
-campagna simile.</p>
+campagna simile. Una campagna in invio non si modifica: si duplica.</p>
 <h2 id="digest-rss">Digest RSS</h2>
-<p>Alla creazione scegli "Digest RSS" e indica l'URL del feed: non serve
-scrivere il contenuto, viene generato automaticamente a ogni nuovo articolo
-(il controllo avviene periodicamente). Al primo controllo viene inviato solo
-l'articolo più recente, non tutto lo storico del feed. La scheda della
+<p>Alla creazione, nelle Opzioni avanzate, scegli "Digest RSS" e indica nel passo 1
+l'URL del feed: non serve scrivere il contenuto, viene generato automaticamente a
+ogni nuovo articolo (il controllo avviene periodicamente). Al primo controllo viene
+inviato solo l'articolo più recente, non tutto lo storico del feed. La scheda della
 campagna mostra l'URL del feed e il link dell'ultimo articolo già inviato.</p>
 <h2 id="triggered">Triggered</h2>
-<p>Alla creazione scegli "Triggered": oggetto e contenuto si scrivono come per
-una campagna normale (puoi anche inviare una prova), ma l'invio non parte da
-qui — lo innesca un sistema esterno con una chiave API dedicata (vedi il
-capitolo API). Il destinatario deve essere già iscritto e confermato sulla
+<p>Alla creazione, nelle Opzioni avanzate, scegli "Triggered": oggetto e contenuto si
+scrivono come per una campagna normale (puoi anche inviare una prova), ma l'invio
+non parte da qui — lo innesca un sistema esterno con una chiave API dedicata (vedi
+il capitolo API). Il destinatario deve essere già iscritto e confermato sulla
 lista scelta come target: non viene iscritto automaticamente.</p><div class="pager"><span><a href="04-segmenti.html">← 4. Segmenti</a></span><span><a href="06-galleria-e-spazio.html">6. Galleria media e spazio →</a></span></div></main></body></html>

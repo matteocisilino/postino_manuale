@@ -4,8 +4,9 @@
 
 Le immagini usate nelle campagne e nei template vivono nella **galleria del
 namespace**: appartengono al namespace, non a chi le ha caricate, così
-restano disponibili a chiunque lavori su quel namespace. La trovi aprendo
-**Galleria media** dall'editor visuale di una campagna o di un template.
+restano disponibili a chiunque lavori su quel namespace. La trovi dall'editor visuale di
+una campagna o di un template: si apre con il pulsante **Immagine** o con un doppio
+clic su un'immagine già nel messaggio.
 
 - **Caricare un'immagine:** scegli il file dalla galleria. Formati accettati:
   JPG, PNG, GIF, WebP; dimensione massima 5 MB.
@@ -13,10 +14,11 @@ restano disponibili a chiunque lavori su quel namespace. La trovi aprendo
   namespace (stesso contenuto, anche con nome file diverso), Postino
   riconosce il duplicato e riusa quella già caricata, senza occupare altro
   spazio.
-- **Selezionare un'immagine:** nell'editor visuale, seleziona prima un
-  elemento del canvas, poi apri la galleria e scegli l'immagine: viene
-  inserita subito dopo l'elemento selezionato. Per sostituire un'immagine
-  già nel messaggio, fai doppio clic su di essa.
+- **Inserire un'immagine:** nell'editor visuale, il pulsante **Immagine** inserisce
+  un blocco e apre la galleria. Se hai selezionato un elemento, il blocco va dopo
+  di esso nella stessa colonna; altrimenti in fondo al messaggio.
+- **Sostituire un'immagine:** fai doppio clic su di essa, oppure selezionala e
+  usa **Cambia immagine**.
 
 ## Lo spazio
 

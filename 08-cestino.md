@@ -32,7 +32,7 @@ prima.
 
 ## Aprire il cestino
 
-Dalla barra laterale, sezione **Sistema**, voce **Cestino**. La pagina raggruppa gli
+Dalla barra laterale, nel gruppo **Amministrazione**, voce **Cestino**. La pagina raggruppa gli
 elementi per tipo: Namespace, Utenti, Liste, Mittenti, Template, Webhook. Per ogni
 elemento vedi il nome e la data in cui è stato eliminato.
 
