@@ -104,6 +104,12 @@ in quell'indirizzo di ritorno. Deve avere un record DNS che lo instrada al
 server dei bounce di Postino: il tuo amministratore di sistema può indicarti
 esattamente quale record impostare.
 
+## Reclami spam
+
+Se un destinatario segnala un messaggio come spam, Postino smette di scrivere a
+quell'indirizzo per il namespace che ha inviato il messaggio. Gli altri
+namespace non sono coinvolti.
+
 ## Webhook bounce
 
 Il **secret del webhook** è una chiave segreta che permette a Postino di

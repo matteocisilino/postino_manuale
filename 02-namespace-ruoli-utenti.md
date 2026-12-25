@@ -30,6 +30,8 @@ Dalla pagina **Utenti e accessi** (riservata agli amministratori):
    password provvisoria, mostrata una sola volta: comunicala all'utente, che la
    dovrà cambiare al primo accesso.
 2. **Assegna un ruolo a un utente esistente:** scegli l'utente, il ruolo e conferma.
+   Se l'utente ha già ruoli in namespace che non amministri, deve farlo il super
+   admin.
 3. **Cambia il ruolo:** dal menu di ogni assegnazione.
 4. **Modifica un account:** dall'icona a matita nella lista "Tutti gli utenti" puoi
    cambiare nome ed email. Il flag di super admin lo cambia solo il super admin.
