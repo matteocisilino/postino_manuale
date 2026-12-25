@@ -51,3 +51,9 @@ Sotto, la pagina mostra:
 Molte schermate lavorano su un namespace. Quando crei una lista, una campagna o
 carichi un'immagine, scegli il namespace di destinazione: tutto ciò che fai resta
 dentro quel namespace.
+
+## Sicurezza dell'accesso
+
+Quando cambi o recuperi la password, le altre sessioni aperte vengono chiuse. Il
+recupero dalla pagina di accesso scollega anche Google/Microsoft. Dopo troppi
+tentativi di accesso falliti bisogna aspettare prima di riprovare.
