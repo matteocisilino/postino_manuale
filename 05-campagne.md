@@ -145,3 +145,10 @@ scrivono come per una campagna normale (puoi anche inviare una prova), ma l'invi
 non parte da qui — lo innesca un sistema esterno con una chiave API dedicata (vedi
 il capitolo API). Il destinatario deve essere già iscritto e confermato sulla
 lista scelta come target: non viene iscritto automaticamente.
+
+## Rilevare le aperture e rispettare chi le rifiuta
+
+Nelle **Opzioni avanzate** del primo passo trovi due caselle, accese di default: **Rileva le aperture** (con un'immagine invisibile) e **Rileva i clic sui link**. Se spegni le aperture, la campagna mostra "Non rilevate".
+
+Chi riceve l'email può rifiutare il rilevamento delle aperture dal link **Gestisci preferenze** (`[PREFERENCES_URL]`): lascialo in fondo al messaggio. Se manca, al terzo passo compare un avviso. Il rifiuto vale per quell'indirizzo in tutte le liste del cliente e non lo disiscrive.
+
