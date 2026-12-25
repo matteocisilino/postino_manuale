@@ -51,7 +51,8 @@ tuo provider di dominio o del tuo hosting).</p>
 dominio (o dei suoi sottodomini).</p>
 <h2 id="la-zona-di-invio">La zona di invio</h2>
 <p>I CNAME dei domini puntano a una <strong>zona</strong> gestita da Postino. In <strong>Domini di
-invio</strong>, il riquadro <strong>Zona di invio</strong> mostra quella in uso:</p>
+invio</strong>, il riquadro <strong>Zona di invio</strong> mostra quella in uso (se è già
+configurata lo trovi in fondo alla pagina, sotto <strong>Impostazioni avanzate</strong>):</p>
 <ul>
 <li><strong>Predefinita:</strong> la imposta il super admin sul server. Se non c'è, non puoi
   aggiungere domini e compare un messaggio che lo spiega.</li>
@@ -93,8 +94,24 @@ inserire nel DNS. Accanto a ogni valore c'è il pulsante per copiarlo.</p>
 <h2 id="verifica">Verifica</h2>
 <p>Premi <strong>Verifica ora</strong> dopo aver pubblicato i record. Postino interroga
 direttamente i nameserver del tuo dominio, quindi una correzione si vede
-subito. Accanto a ogni record compare l'esito; se qualcosa non va, trovi cosa
-è stato letto e un suggerimento per correggere.</p>
+subito.</p>
+<p>In cima al riquadro del dominio c'è la risposta, con l'ora dell'ultima
+verifica:</p>
+<ul>
+<li><strong>Tutto a posto: puoi inviare</strong> (verde): non devi fare altro. Se manca solo
+  il record facoltativo di tracking, è scritto lì.</li>
+<li><strong>Non ancora pronto: N record su M a posto</strong> (giallo): correggi quelli
+  elencati.</li>
+<li><strong>Puoi inviare, ma c'è un problema</strong> (giallo): un record di un dominio
+  attivo non è più corretto. Sistemalo prima del controllo successivo.</li>
+<li><strong>Invii fermi</strong> (rosso): il dominio è sospeso.</li>
+<li><strong>Verifica non conclusa</strong> (grigio): il DNS non ha risposto. Non è un errore
+  nei tuoi record: riprova più tardi.</li>
+</ul>
+<p>Nella tabella, ogni record ha il suo stato: <strong>A posto</strong>, <strong>Manca</strong>, <strong>Valore
+diverso</strong>, <strong>Non verificato</strong> o <strong>Da verificare</strong>. <strong>Il tuo record è giusto</strong>
+significa che il problema è nella zona di invio, non nel tuo DNS. Sotto il
+record trovi cosa è stato letto e un suggerimento per correggere.</p>
 <p>Se il dominio è appena stato configurato, la propagazione del DNS può
 richiedere qualche minuto. Postino ricontrolla da solo ogni 15 minuti finché il
 dominio non è attivo.</p>

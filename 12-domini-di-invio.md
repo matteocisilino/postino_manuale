@@ -22,7 +22,8 @@ dominio (o dei suoi sottodomini).
 ## La zona di invio
 
 I CNAME dei domini puntano a una **zona** gestita da Postino. In **Domini di
-invio**, il riquadro **Zona di invio** mostra quella in uso:
+invio**, il riquadro **Zona di invio** mostra quella in uso (se è già
+configurata lo trovi in fondo alla pagina, sotto **Impostazioni avanzate**):
 
 - **Predefinita:** la imposta il super admin sul server. Se non c'è, non puoi
   aggiungere domini e compare un messaggio che lo spiega.
@@ -67,8 +68,25 @@ Alcuni consigli ricorrenti:
 
 Premi **Verifica ora** dopo aver pubblicato i record. Postino interroga
 direttamente i nameserver del tuo dominio, quindi una correzione si vede
-subito. Accanto a ogni record compare l'esito; se qualcosa non va, trovi cosa
-è stato letto e un suggerimento per correggere.
+subito.
+
+In cima al riquadro del dominio c'è la risposta, con l'ora dell'ultima
+verifica:
+
+- **Tutto a posto: puoi inviare** (verde): non devi fare altro. Se manca solo
+  il record facoltativo di tracking, è scritto lì.
+- **Non ancora pronto: N record su M a posto** (giallo): correggi quelli
+  elencati.
+- **Puoi inviare, ma c'è un problema** (giallo): un record di un dominio
+  attivo non è più corretto. Sistemalo prima del controllo successivo.
+- **Invii fermi** (rosso): il dominio è sospeso.
+- **Verifica non conclusa** (grigio): il DNS non ha risposto. Non è un errore
+  nei tuoi record: riprova più tardi.
+
+Nella tabella, ogni record ha il suo stato: **A posto**, **Manca**, **Valore
+diverso**, **Non verificato** o **Da verificare**. **Il tuo record è giusto**
+significa che il problema è nella zona di invio, non nel tuo DNS. Sotto il
+record trovi cosa è stato letto e un suggerimento per correggere.
 
 Se il dominio è appena stato configurato, la propagazione del DNS può
 richiedere qualche minuto. Postino ricontrolla da solo ogni 15 minuti finché il
